@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "locked_message": "지금은 이 프로그램의 사용이 잠시 멈춰 있습니다.\n필요하시면 연화사진관(0507-1459-8871)으로 연락 주세요.",
+  "min_version": "2.18",
+  "blocked_versions": [],
+  "expires_at": null,
+  "grace_hours": 72,
+  "latest_version": "2.18",
+  "notes": "v2.18 — 설치형 앱 첫 배포 (원격 잠금·업데이트 포함)",
+  "downloads": {
+    "mac_arm64": {
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18/yeonhwa-passport-v2.18-mac-arm64.zip",
+      "sha256": "",
+      "size": 0
+    }
+  }
+}
