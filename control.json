@@ -5,13 +5,13 @@
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18.3",
-  "notes": "v2.18.3 — 사진 선택 창의 '-1712 (AppleEvent 시간 초과)' 오류를 뿌리부터 고쳤습니다.\n· 사진 선택을 누르면 앱 안에 들어 있는 맥 기본 창(NSOpenPanel)으로 뜹니다 — 얼마나 오래 열어 두어도 시간 초과가 나지 않습니다\n· 개발자 도구 설치 팝업도 뜨지 않습니다\n· 규격·보정 방식은 v2.18.2 와 같습니다",
+  "latest_version": "2.18.4",
+  "notes": "v2.18.4 — 증명사진 머리 위 여백 3mm · 흰 테두리 공용 옵션(없음/1.0~1.6mm) · 재단선을 아주 연하게(#D8D8D8) · 미국 비자 5×7 인화지\n· 증명사진: 정수리 위 3mm, 그만큼 얼굴을 키워 몸이 길어지지 않게 했습니다\n· 흰 테두리: 인화 시트 컷 바깥에만 (제출용 파일은 테두리 없이 규격 그대로)\n  재단선은 테두리 바깥에만 그립니다 — 자르면 사방에 흰 테두리가 남습니다\n· 미국 비자는 5×7 인화지(2100×1500px)로, 컷 간격 48px\n· '반명함 흰테두리'는 '연화전용 · 반명함 흰테두리'로 이름만 바꿔 유지",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.3/yeonhwa-passport-v2.18.3-mac-arm64.zip",
-      "sha256": "6395f732d8ccd8f7cad6d64f040867e4b96562c7fce846d62c4e250124ce3fd3",
-      "size": 62526312
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.4/yeonhwa-passport-v2.18.4-mac-arm64.zip",
+      "sha256": "6c4d53b8878062576fbfa710e719c3cdcd24f3e69dfd842a6f400e3c689c55eb",
+      "size": 62539909
     }
   }
 }
