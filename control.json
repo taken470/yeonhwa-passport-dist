@@ -5,13 +5,13 @@
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18.1",
-  "notes": "v2.18.1 — 인터넷이 멀쩡한데 '인터넷에 연결되지 않아 사용 확인을 하지 못했습니다' 로 잠기던 문제를 고쳤습니다.\n· 앱 안에 HTTPS 인증서를 함께 넣어 사용 확인·업데이트 내려받기가 정상 동작합니다\n· 규격·보정 방식은 v2.18 과 같습니다",
+  "latest_version": "2.18.2",
+  "notes": "v2.18.2 — 앱이 혼자 꺼지던 문제를 고쳤습니다.\n· 화면이 20분 조용하면 스스로 종료되던 기능을 껐습니다. [프로그램 종료] 전에는 꺼지지 않습니다\n· 사파리에서 탭을 닫거나 옮겨도 앱이 꺼지지 않습니다 (다시 열면 같은 화면)\n· 사진 선택 창을 2분 넘게 열어 두어도 오류(-1712)가 나지 않고, 개발자 도구 설치 팝업도 뜨지 않습니다\n· 규격·보정 방식은 v2.18.1 과 같습니다",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.1/yeonhwa-passport-v2.18.1-mac-arm64.zip",
-      "sha256": "be2693175943a3ac4edd7364e2356edc03d48ad3e3dd3ae7c2371388374641f6",
-      "size": 67367307
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.2/yeonhwa-passport-v2.18.2-mac-arm64.zip",
+      "sha256": "69b19574986becda2552a0020c74793707635f6801c037a93a09ab9d75709bd3",
+      "size": 67371456
     }
   }
 }
