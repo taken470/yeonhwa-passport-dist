@@ -21,20 +21,20 @@
 
 릴리즈에 새 `.zip` 을 올린 뒤 `control.json` 의 값을 바꿉니다.
 
-- `latest_version`: 새 버전 (예: `"2.18.2"`)
+- `latest_version`: 새 버전 (예: `"2.18.3"`)
 - `notes`: 업데이트 창에 보여 줄 설명
 - `downloads.mac_arm64.url` / `sha256`: 새 `.zip` 주소와 sha256
 
 앱 화면 오른쪽 위 **[업데이트 확인]** → **[지금 업데이트]** 를 누르면 내려받아 스스로 교체합니다.
 
-## v2.18.2 설치 파일 (최신)
+## v2.18.3 설치 파일 (최신)
 
 - 앱 전체가 든 zip (모든 기기에서 받을 수 있는 공개 주소):
-  `releases/v2.18.2/yeonhwa-passport-v2.18.2-mac-arm64.zip` (64MB) — 압축을 풀면
+  `releases/v2.18.3/yeonhwa-passport-v2.18.3-mac-arm64.zip` (60MB) — 압축을 풀면
   `연화사진관 사진규격 변환기.app` 이 나옵니다. Applications 폴더로 옮겨 더블클릭.
 - 같은 앱을 설치 창(.dmg)으로 담은 파일은 비공개 저장소
-  `taken470/yeonhwa-passport-app` 의 Releases(v2.18.2)에 있습니다.
-- 이전 판(v2.18.1 · v2.18)의 zip 은 `releases/` 아래에 그대로 남겨 두었습니다.
+  `taken470/yeonhwa-passport-app` 의 Releases(v2.18.3)에 있습니다.
+- 이전 판(v2.18.2 · v2.18.1 · v2.18)의 zip 은 `releases/` 아래에 그대로 남겨 두었습니다.
 - `sha256.txt` 로 파일이 원본과 같은지 확인할 수 있습니다.
 
 > zip 을 만든 뒤 이름을 바꾸지 마세요. `control.json` 의 `downloads.mac_arm64.url` 이
