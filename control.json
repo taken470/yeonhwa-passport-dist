@@ -5,13 +5,13 @@
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18",
-  "notes": "v2.18 — 설치형 앱 첫 배포\n· 더블클릭 한 번으로 열립니다 (터미널·라이브러리 설치 없음)\n· 화면 오른쪽 위 [업데이트 확인]으로 스스로 새 버전으로 바뀝니다\n· 원격 잠금: 필요할 때 사용을 멈출 수 있습니다",
+  "latest_version": "2.18.1",
+  "notes": "v2.18.1 — 인터넷이 멀쩡한데 '인터넷에 연결되지 않아 사용 확인을 하지 못했습니다' 로 잠기던 문제를 고쳤습니다.\n· 앱 안에 HTTPS 인증서를 함께 넣어 사용 확인·업데이트 내려받기가 정상 동작합니다\n· 규격·보정 방식은 v2.18 과 같습니다",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18/yeonhwa-passport-v2.18-mac-arm64.zip",
-      "sha256": "40b8ecee3ff51fe60c99903e7729db5754b93f2de4cfa05fb0d00f2e8dde8d4f",
-      "size": 67239679
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.1/yeonhwa-passport-v2.18.1-mac-arm64.zip",
+      "sha256": "be2693175943a3ac4edd7364e2356edc03d48ad3e3dd3ae7c2371388374641f6",
+      "size": 67367307
     }
   }
 }
