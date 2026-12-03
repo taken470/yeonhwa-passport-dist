@@ -5,13 +5,13 @@
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18.7",
-  "notes": "v2.18.7 — 포토샵 파일(.psd·.psb·.tga·.ico·.jfif·.pcx)도 그대로 열립니다\n· .psd/.psb 는 레이어 합성이 없으면 맥 기본 변환기(sips)로 한 번 더 열어 봄\n· [재단선] 옆에 [끝까지 절단선] (기본 켜짐) — 칸 경계선이 인화지 상하좌우 끝까지\n· 끄면 예전처럼 사진 칸 둘레에만 · 반반·흰 테두리 포함 전 규격 동일",
+  "latest_version": "2.18.8",
+  "notes": "v2.18.8 — 옵션을 한 영역에 모음\n· 재단선 실선 7단계 (기본 5단계 #D8D8D8 그대로)\n· 용지 4×6 · 5×7(사방 4mm) · A4(사방 5mm) — 최대 매수 자동 배치\n· 사진 사이 간격 0~5mm(0.2mm) 가로·세로 따로 · 사진 위치 ±10px\n· 반반 시트는 4×6을 넘으면 5×7 → A4로 넓히고 이유를 알려 줌\n· 옵션 프리셋 저장·이름 변경·삭제·기본값 복원 · 마지막 설정 유지 · 출력 미리보기\n· 기본값에서는 v2.18.7과 똑같은 결과 (31종 전수 확인)",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.7/yeonhwa-passport-v2.18.7-mac-arm64.zip",
-      "sha256": "5848e5f9c7829fa94ddcff4f63750f02e2739bfdcec6438c125d581e4f71936f",
-      "size": 62555654
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.8/yeonhwa-passport-v2.18.8-mac-arm64.zip",
+      "sha256": "9856f9489e33cf58e4b47c273529474e607c88013430dd035adfadc880e433c3",
+      "size": 62602409
     }
   }
 }
