@@ -10,8 +10,8 @@
   "downloads": {
     "mac_arm64": {
       "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.8/yeonhwa-passport-v2.18.8-mac-arm64.zip",
-      "sha256": "9856f9489e33cf58e4b47c273529474e607c88013430dd035adfadc880e433c3",
-      "size": 62602409
+      "sha256": "d1b7310d019eafc2e1827fa41eed891508d284adef13c1a222554da918902283",
+      "size": 62602811
     }
   }
 }
