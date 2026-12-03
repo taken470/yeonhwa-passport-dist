@@ -5,13 +5,13 @@
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18.8",
-  "notes": "v2.18.8 — 옵션을 한 영역에 모음\n· 재단선 실선 7단계 (기본 5단계 #D8D8D8 그대로)\n· 용지 4×6 · 5×7(사방 4mm) · A4(사방 5mm) — 최대 매수 자동 배치\n· 사진 사이 간격 0~5mm(0.2mm) 가로·세로 따로 · 사진 위치 ±10px\n· 반반 시트는 4×6을 넘으면 5×7 → A4로 넓히고 이유를 알려 줌\n· 옵션 프리셋 저장·이름 변경·삭제·기본값 복원 · 마지막 설정 유지 · 출력 미리보기\n· 기본값에서는 v2.18.7과 똑같은 결과 (31종 전수 확인)",
+  "latest_version": "2.18.9",
+  "notes": "v2.18.9 — 5×7 반반 · A4 규격별 구역 묶음 · 규격별 장수\n· [규격 고르기] 4×6 반반 아래에 '2개 규격 반반 배치 (5×7)' · '2개 이상 다중 선택 A4' 추가\n· A4 는 고른 순서대로 규격별 구역을 나눠 같은 규격끼리 모아 최대 매수 자동 배치 (사방 5mm)\n· 규격별 장수 −/＋·숫자 입력 (최소 1장) · 넘치면 다음 A4 장으로 이어 붙이고 빨간 안내\n· 4×6→5×7 · 4×6→A4 · 5×7→A4 자동 변경을 선택·옵션·미리보기 세 곳에 빨간색으로 계속 표시\n· 다중 규격 절단선은 구역 경계까지만 · 규격별 ±10px 위치 분리\n· 기본값과 기본 4×6 반반은 v2.18.8 과 픽셀까지 동일 (31종 전수 확인)",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/raw/main/releases/v2.18.8/yeonhwa-passport-v2.18.8-mac-arm64.zip",
-      "sha256": "d1b7310d019eafc2e1827fa41eed891508d284adef13c1a222554da918902283",
-      "size": 62602811
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.9/yeonhwa-passport-v2.18.9-mac-arm64.zip",
+      "sha256": "bb63c0f81dc16a8bdef7478200b055921f2cedfa368bafda7e69cebb618f3a93",
+      "size": 62635662
     }
   }
 }
