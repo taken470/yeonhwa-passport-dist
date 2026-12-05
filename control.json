@@ -5,13 +5,13 @@
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18.16",
-  "notes": "v2.18.16 — 결과 화면에서 곧바로 [AirDrop 보내기] (사진·규격·저장 위치는 v2.18.15 와 같음)\n· 결과 미리보기의 손님 제공용(규격) 카드·4×6 출력용 카드 아래, [결과 폴더 열기] 옆에 [AirDrop 보내기]\n· Finder 끌어다 보내기에서 '실패함'(-10) 이 되던 파일도 앱이 NSSharingService(com.apple.share.AirDrop.send)로 직접 보냅니다\n· 앱 자기 자신을 --airdrop-send 서브프로세스로 띄워 메인 스레드에서 창을 띄움 (보냄·실패·닫음·3분 뒤 스스로 종료)\n· POST /api/airdrop_send — 존재하는 결과 파일만 보내고, 맥이 아니면 안내만 (이번 작업 밖 파일 403)\n· [AirDrop 진단] 이 이번 실행 결과 폴더(state.last_out_dir)와 그 위 폴더·첫 .jpg 의 ls -ldO@e/laO@e·stat 까지 검사\n· 자가 점검에 airdrop_appkit · airdrop_service_ok 추가 — AirDrop 서비스가 빠진 빌드는 배포하지 않음\n· 31종 기본 출력·4×6 반반·A4 다중은 v2.18.15 와 픽셀까지 동일 (자체 검증 228건)",
+  "latest_version": "2.18.17",
+  "notes": "v2.18.17 — [AirDrop 보내기] 가 /tmp 임시 복사본으로 보내 com.apple.macl 실패를 없앰 (사진·규격·저장 위치는 v2.18.16 과 같음)\n· 원인: 변환결과 폴더 파일의 com.apple.macl 때문에 sharingd 가 BDAirDropFileZipper: BOMBomInsertFSObject failed → NSPOSIXErrorDomain Code=2 No such file or directory\n· --airdrop-send 가 /tmp/yh_airdrop_… (권한 0755)에 원래 파일명 그대로 복사 → 0644 · xattr -c → 그 복사본만 NSSharingService 로 전송\n· 같은 이름이 겹치면 _1 을 붙여 충돌 방지, 원본 파일은 읽기만 함\n· 전송 완료·실패·창 닫음·3분 만료로 서브프로세스가 끝나면 finally 에서 임시 폴더 삭제 (보내는 중에는 지우지 않음)\n· 앱이 강제 종료되어 남은 6시간 지난 임시 폴더는 다음 보내기 때 조용히 정리\n· 자가 점검 airdrop_stage_* (원래 이름·바이트·0755/0644·충돌 _1·정리·안전장치) + make_dmg 강제 확인\n· 31종 기본 출력·4×6 반반·A4 다중은 v2.18.16 과 픽셀까지 동일 (자체 검증 268건)",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.16/yeonhwa-passport-v2.18.16-mac-arm64.zip",
-      "sha256": "35d2533ee4cfb99f09faba94fbb6417584619ac5f70029965ea66cba74ed763d",
-      "size": 62679079
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.17/yeonhwa-passport-v2.18.17-mac-arm64.zip",
+      "sha256": "be46b21734365bacb753ab8578111e471a027693f61091ed7d8328e26a5d4b93",
+      "size": 62685095
     }
   }
 }
