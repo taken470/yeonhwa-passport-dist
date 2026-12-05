@@ -5,13 +5,13 @@
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18.11",
-  "notes": "v2.18.11 — [업데이트 확인] 오류 숫자(501) 방지 (변환 결과·화면은 v2.18.10 과 같음)\n· 연결이 어긋나 남은 요청 본문이 다음 요청에 붙어 501 이 되던 원인을 없앰 (모든 응답에서 본문을 비움)\n· OPTIONS 요청에 204 로 응답 (같은 출처에만 허용 머리말)\n· [업데이트 확인] 이 실패하면 GET /api/status?refresh=1 로 조용히 다시 확인해 정상 결과 표시\n· 그래도 안 되면 \"잠시 연결이 원활하지 않습니다. 한 번 더 눌러 주세요.\" 만 표시 (501 같은 숫자 없음)\n· 31종 기본 출력·기본 4×6 반반은 v2.18.10 과 픽셀까지 동일 (전수 회귀 111건 통과)",
+  "latest_version": "2.18.12",
+  "notes": "v2.18.12 — 변환 결과 폴더에서 바로 AirDrop (사진·규격·화질·화면은 v2.18.11 과 같음)\n· 결과 폴더 안의 파일을 AirDrop 으로 보내면 '실패함' 이 뜨던 문제를 고침\n· 임시 작업 폴더(0700)의 권한·확장 속성을 결과 파일에 옮기지 않음 (copyfile · 폴더 0755 · 파일 0644)\n· macOS Finder/APFS 와 같은 한글 이름(NFD)으로 결과 폴더·파일을 만듦 (보이는 글자는 그대로)\n· 저장 직후 com.apple.quarantine 등 불필요한 확장 속성을 조용히 정리\n· 31종 기본 출력·기본 4×6 반반은 v2.18.11 과 픽셀까지 동일 (전수 회귀 107건 통과)",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.11/yeonhwa-passport-v2.18.11-mac-arm64.zip",
-      "sha256": "869f0236854b3b96123396389d9e6f9662bff9ca3648053f340e8f119f1de4c9",
-      "size": 62641367
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.12/yeonhwa-passport-v2.18.12-mac-arm64.zip",
+      "sha256": "5e1959c5c570f81f8ff1b520460ad0d74ff84611e898917e563ef49ce23153e8",
+      "size": 62645168
     }
   }
 }
