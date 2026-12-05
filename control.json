@@ -6,7 +6,7 @@
   "expires_at": null,
   "grace_hours": 72,
   "latest_version": "2.18.12",
-  "notes": "v2.18.12 — 변환 결과 폴더에서 바로 AirDrop (사진·규격·화질·화면은 v2.18.11 과 같음)\n· 결과 폴더 안의 파일을 AirDrop 으로 보내면 '실패함' 이 뜨던 문제를 고침\n· 임시 작업 폴더(0700)의 권한·확장 속성을 결과 파일에 옮기지 않음 (copyfile · 폴더 0755 · 파일 0644)\n· macOS Finder/APFS 와 같은 한글 이름(NFD)으로 결과 폴더·파일을 만듦 (보이는 글자는 그대로)\n· 저장 직후 com.apple.quarantine 등 불필요한 확장 속성을 조용히 정리\n· 31종 기본 출력·기본 4×6 반반은 v2.18.11 과 픽셀까지 동일 (전수 회귀 107건 통과)",
+  "notes": "v2.18.12 — 변환 결과 폴더에서 바로 AirDrop (사진·규격·화질·화면은 v2.18.11 과 같음)\n· 결과 폴더 안의 파일을 AirDrop 으로 보내면 '실패함' 이 뜨던 문제를 고침\n· 임시 작업 폴더(0700)의 권한·확장 속성을 결과 파일에 옮기지 않음 (copyfile · 폴더 0755 · 파일 0644)\n· macOS Finder/APFS 와 같은 한글 이름(NFD)으로 결과 폴더·파일을 만듦 (보이는 글자는 그대로)\n· 저장 직후 com.apple.quarantine 등 불필요한 확장 속성을 조용히 정리\n· 31종 기본 출력·기본 4×6 반반은 v2.18.11 과 픽셀까지 동일 (전수 회귀 108건 통과)",
   "downloads": {
     "mac_arm64": {
       "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.12/yeonhwa-passport-v2.18.12-mac-arm64.zip",
