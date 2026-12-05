@@ -1,17 +1,18 @@
 {
+  "_readme": "이 파일은 앱이 10분마다(그리고 앱을 열 때) 읽는 제어 파일입니다. 실제 배포본은 taken470/yeonhwa-passport-dist 저장소의 같은 이름 파일입니다. 여기 값은 템플릿입니다.",
   "enabled": true,
   "locked_message": "지금은 이 프로그램의 사용이 잠시 멈춰 있습니다.\n필요하시면 연화사진관(0507-1459-8871)으로 연락 주세요.",
   "min_version": "2.18",
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18.17",
-  "notes": "v2.18.17 — [AirDrop 보내기] 가 /tmp 임시 복사본으로 보내 com.apple.macl 실패를 없앰 (사진·규격·저장 위치는 v2.18.16 과 같음)\n· 원인: 변환결과 폴더 파일의 com.apple.macl 때문에 sharingd 가 BDAirDropFileZipper: BOMBomInsertFSObject failed → NSPOSIXErrorDomain Code=2 No such file or directory\n· --airdrop-send 가 /tmp/yh_airdrop_… (권한 0755)에 원래 파일명 그대로 복사 → 0644 · xattr -c → 그 복사본만 NSSharingService 로 전송\n· 같은 이름이 겹치면 _1 을 붙여 충돌 방지, 원본 파일은 읽기만 함\n· 전송 완료·실패·창 닫음·3분 만료로 서브프로세스가 끝나면 finally 에서 임시 폴더 삭제 (보내는 중에는 지우지 않음)\n· 앱이 강제 종료되어 남은 6시간 지난 임시 폴더는 다음 보내기 때 조용히 정리\n· 자가 점검 airdrop_stage_* (원래 이름·바이트·0755/0644·충돌 _1·정리·안전장치) + make_dmg 강제 확인\n· 31종 기본 출력·4×6 반반·A4 다중은 v2.18.16 과 픽셀까지 동일 (자체 검증 268건)",
+  "latest_version": "2.18.18",
+  "notes": "v2.18.18 — 파인더 '변환결과' 폴더에서도 AirDrop · 결과 미리보기 유지 ([AirDrop 보내기] 여러 번)\n· 맥에서는 결과를 /tmp 스테이지(yh_finder_… · 0755 · 파일 0644 · xattr -c)에 먼저 완성한 뒤, /usr/bin/osascript 로 macOS Finder 에게 move 를 시켜 Finder 가 직접 '변환결과' 폴더로 옮깁니다 (with timeout 15초)\n· Finder 자동화 거부(-1743)·시간 초과·이름 충돌이면 그 폴더만 예전 방식(직접 복사·이동 + 0755/0644 + xattr 정리)으로 — 변환이 실패하는 일은 없습니다\n· Info.plist 에 NSAppleEventsUsageDescription 추가 — 처음 한 번 \"Finder 를 제어하려고 합니다\" [확인] (거부해도 예전처럼 저장)\n· ③ 결과 미리보기는 다음 [변환 작업 시작] 전까지 유지 — 화면을 새로 열거나 새 탭에서도 서버가 기억한 결과(/api/last_result)를 그대로 그림, 새 변환 시작에서만 비움\n· [AirDrop 보내기] 는 요청이 끝나면(finally) 바로 다시 눌림 — 같은 파일을 여러 기기에 몇 번이고\n· YH_FINDER_STAGE=0 비상 스위치 · 윈도우·리눅스는 v2.18.17 과 동일 · [AirDrop 진단] 그대로\n· 31종 기본 출력·4×6 반반·A4 다중은 v2.18.17 과 픽셀까지 동일",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.17/yeonhwa-passport-v2.18.17-mac-arm64.zip",
-      "sha256": "be46b21734365bacb753ab8578111e471a027693f61091ed7d8328e26a5d4b93",
-      "size": 62685095
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.18/yeonhwa-passport-v2.18.18-mac-arm64.zip",
+      "sha256": "62fce539841292e3a0f64f8bb4ae493ed49ce7b0e0ee9e8f95f73ccf4d10cbc0",
+      "size": 62701913
     }
   }
 }
