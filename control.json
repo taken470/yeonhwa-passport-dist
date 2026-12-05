@@ -5,13 +5,13 @@
   "blocked_versions": [],
   "expires_at": null,
   "grace_hours": 72,
-  "latest_version": "2.18.14",
-  "notes": "v2.18.14 — 저장 위치를 원래대로(원본 사진 옆 '변환결과') · Downloads 안에서도 AirDrop (사진·규격·화질·화면은 v2.18.13 과 같음)\n· v2.18.13 의 바탕화면(~/Desktop/변환결과) 저장을 거두고, 원본 사진을 연 폴더 옆 '변환결과'로 복원 (윈도우·리눅스와 동일)\n· macOS 결과 폴더·파일에 상속 ACL 제거(chmod -N)·잠금 해제(chflags nouchg) — Downloads/변환결과 안에서도 AirDrop\n· 앱 번들 Info.plist 에 Downloads·Desktop·Documents 폴더 사용 설명(TCC) 추가\n· '변환결과' 폴더 자체도 0755·속성 정리 (예전 실행 폴더는 그대로)\n· 31종 기본 출력·기본 4×6 반반·A4 다중은 v2.18.13 과 픽셀까지 동일 (자체 검증 131건)",
+  "latest_version": "2.18.15",
+  "notes": "v2.18.15 — 화면에 [AirDrop 진단] 버튼 추가 (사진·규격·화질·저장 위치·화면은 v2.18.14 와 같음)\n· 화면 위 [업데이트 확인] 옆 [AirDrop 진단] — Downloads/변환결과 에서 AirDrop 이 '실패함' 이 되는 원인을 터미널 없이 읽습니다\n· 앱 버전·sw_vers·실행 경로·codesign·앱 번들 xattr, Downloads·변환결과 realpath·ls -ldO@e, 최근 실행 폴더·첫 .jpg 의 ls -laO@e·stat, 대조군 이미지, 최근 10분 sharingd·Finder·com.apple.sharing 로그 45줄\n· 모든 명령 5~10초 시간 제한·예외 방어 — 실패해도 앱이 멈추거나 500 이 나지 않음 (macOS 아니면 수집 건너뜀)\n· [진단 결과 복사] 한 번에 클립보드 복사 (navigator.clipboard + textarea 대체)\n· 31종 기본 출력·4×6 반반·A4 다중은 v2.18.14 와 픽셀까지 동일 (자체 검증 176건)",
   "downloads": {
     "mac_arm64": {
-      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.14/yeonhwa-passport-v2.18.14-mac-arm64.zip",
-      "sha256": "acbe702339657e9207f8662f07a644efa3fe1692962e406065a4ab8ea7b71b1e",
-      "size": 62658183
+      "url": "https://github.com/taken470/yeonhwa-passport-dist/releases/download/v2.18.15/yeonhwa-passport-v2.18.15-mac-arm64.zip",
+      "sha256": "63fe891efcbf2dd1adc450f14db9d22f6c85c6b3120e2c9cb7447d349e374261",
+      "size": 62670244
     }
   }
 }
